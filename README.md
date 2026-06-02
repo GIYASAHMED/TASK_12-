@@ -1,6 +1,8 @@
 # Task no 12 
 # Calculate Compund Interest using Javascript 👌 🧑🏻‍💻
 
+<img src="./images/Screenshot 2026-06-02 at 5.15.00 AM.png" alt="Console result screenshot">
+
 ## Project Overview
 
 - A hero page with heading Compund Interest.
